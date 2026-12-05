@@ -85,8 +85,6 @@ verify_*.py
 !.claude/skills/**
 .reviews/
 
-# ignore static files
-static/
 /apps/dsa-desktop/dist/
 /apps/dsa-desktop/node_modules/
 /node_modules/
